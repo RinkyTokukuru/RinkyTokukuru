@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/sunset.png" width="100%" alt="RinkyTokukuru — кот в коралловом шарфе смотрит с крыши на закат и поезд у моря">
+  <img src="./assets/studio.gif" width="100%" alt="RinkyTokukuru программирует в наушниках. Слева в консоли появляются его публичные репозитории и их описания. Справа на балконе кот в красном шарфе смотрит на закат над морем.">
 </p>
 
 <p align="center">
