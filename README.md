@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/studio.gif" width="100%" alt="RinkyTokukuru программирует в наушниках. Слева в консоли появляются его публичные репозитории и их описания. Справа на балконе кот в красном шарфе смотрит на закат над морем.">
+  <img src="./assets/studio.gif" width="100%" alt="RinkyTokukuru wears headphones as he codes. A terminal on the left lists his public projects and their descriptions. On the balcony to the right, a cat in a red scarf watches the sun set over the sea.">
 </p>
 
 <!-- studio:links -->
@@ -10,7 +10,7 @@
 <!-- studio:end -->
 
 <p align="center">
-  <a href="https://github.com/RinkyTokukuru?tab=repositories"><img src="./assets/repositories.svg" width="32%" alt="Репозитории"></a>
-  <a href="https://github.com/RinkyTokukuru?tab=stars"><img src="./assets/stars.svg" width="32%" alt="Звёзды"></a>
-  <a href="https://github.com/RinkyTokukuru?tab=following"><img src="./assets/following.svg" width="32%" alt="Подписки"></a>
+  <a href="https://github.com/RinkyTokukuru?tab=repositories"><img src="./assets/repositories.svg" width="32%" alt="Repositories"></a>
+  <a href="https://github.com/RinkyTokukuru?tab=stars"><img src="./assets/stars.svg" width="32%" alt="Stars"></a>
+  <a href="https://github.com/RinkyTokukuru?tab=following"><img src="./assets/following.svg" width="32%" alt="Following"></a>
 </p>
