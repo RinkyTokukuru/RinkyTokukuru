@@ -5,7 +5,6 @@
 <!-- studio:links -->
 <p align="center">
   <a href="https://github.com/RinkyTokukuru/DroidPulse"><img src="./assets/projects/1.svg" width="48%" alt="DroidPulse"></a>
-  <a href="https://github.com/RinkyTokukuru/Petrograph"><img src="./assets/projects/2.svg" width="48%" alt="Petrograph"></a>
 </p>
 <!-- studio:end -->
 
